@@ -1,94 +1,73 @@
-<h1 align="center">Hi there, I'm Hesam Taghavi 👋</h1>
+# Merhaba, ben Hesam Taqvai 👋
 
-<p align="center">
-  <em>Python developer • CLI tool builder • AI-assisted dev enthusiast</em>
-</p>
+### 💻 Bilgisayar Geliştiricisi | Telegram Bot Geliştirici | Yapay Zeka Araçları
 
-<p align="center">
-  <a href="https://github.com/<your-username>?tab=followers">
-    <img src="https://img.shields.io/github/followers/<your-username>?label=Followers&style=social" alt="GitHub Followers">
-  </a>
-  <a href="https://github.com/<your-username>">
-    <img src="https://img.shields.io/github/stars/<your-username>?label=Stars&style=social" alt="GitHub Stars">
-  </a>
-</p>
+[![GitHub followers](https://img.shields.io/github/followers/hesi22f?label=Takipçi&style=social)](https://github.com/hesi22f)
+[![GitHub stars](https://img.shields.io/github/stars/hesi22f?label=Yıldız&style=social)](https://github.com/hesi22f)
 
 ---
 
-### 🧑‍💻 About Me
+## 🧑‍💻 Hakkımda
 
-- 🔭 Currently building **GateKeeper** — a lightweight policy & approval layer for AI coding agents.
-- 🐍 I love writing **small, sharp Python CLI tools** that solve real problems.
-- 🤖 Interested in the intersection of **AI agents, developer tooling, and safety**.
-- 🌱 Always learning — currently exploring **LLM evaluation** and **static analysis**.
-- 💬 Ask me about **Python, CLI design, GitHub Actions, or AI coding workflows**.
-- 📫 Reach me at **<hhvcv8684@gmail.com>** or open an issue on any of my repos.
-
----
-
-### 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-</p>
+- 🚀 GateKeeper üzerinde çalışıyorum: Yapay zeka ajanları için politika tabanlı ve deterministik bir çatı (framework).
+- 🐍 Küçük ve hızlı Python araçları geliştirmekten keyif alıyorum.
+- 🤖 Yapay zeka ajanları, LLM analizi ve geliştirici araçlarıyla aktif olarak ilgileniyorum.
+- 🌱 Şu anda web geliştirme, hata ayıklama (debugging) ve yazılım mühendisliği üzerine kendimi geliştiriyorum.
+- 🎯 Hedefim: Türkiye'de Bilgisayar Mühendisliği eğitimi almak ve açık kaynak projelere katkıda bulunmak.
+- 📫 Bana ulaşmak için: hhvcv8684@gmail.com
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Teknolojiler
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🐞 Bug Detector</h3>
-      <p align="center">
-        A Python CLI tool that detects bugs using Ruff, Pyflakes, and optional LLM analysis — with clear English reports for files and whole projects.
-      </p>
-      <p align="center">
-        <a href="https://github.com/<your-username>/bug-detector">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repo">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🛡️ GateKeeper</h3>
-      <p align="center">
-        A lightweight policy & approval layer for AI coding agents. Prevents runaway agents, reduces approval fatigue, and keeps an audit log.
-      </p>
-      <p align="center">
-        <a href="https://github.com/<your-username>/gatekeeper">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repo">
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+## 📌 Öne Çıkan Projeler
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=<your-username>&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<your-username>&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-</p>
+### 🛡️ GateKeeper
+Yapay zeka ajanları için politika tabanlı ve deterministik bir yaklaşım. Ajanların hatalı veya riskli kararlar vermesini engelleyerek daha güvenilir ve denetlenebilir raporlar üretmelerini sağlar.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=<your-username>&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</p>
+### 🐛 Hata Bulucu (Issue Creator)
+Python CLI aracı; Ruff, Pyflakes ve isteğe bağlı LLM desteği ile kodda gerçek hataları bulur ve projeler için net İngilizce raporlar üretir.
 
----
+### 🤖 Telegram Botları & Otomasyon
+Telegram Bot API kullanarak geliştirdiğim çeşitli botlar: grup yönetimi, otomatik yanıt sistemleri ve kullanıcı etkileşim araçları.
 
-### ✍️ A Quote I Live By
-
-> *"Simplicity is prerequisite for reliability."* — Edsger W. Dijkstra
+### 🌐 Kişisel Web Sitesi
+Projelerimi ve kendimi tanıttığım kişisel web sitem: [selfhm.ir](https://selfhm.ir)
 
 ---
 
-<p align="center">
-  <em>Thanks for stopping by! ⭐ If you like my work, consider starring a repo or two.</em>
-</p>
+## 📜 Sertifikalar ve Eğitimler
+
+- Linux Eğitimi — Daneshjooyar Academy (3 saat)
+  - Tarih: Nisan 2026 | Sertifika Kodu: 1114343
+
+---
+
+## 📊 GitHub İstatistikleri
+
+![Hesam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hesi22f&show_icons=true&theme=tokyonight&locale=tr)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hesi22f&layout=compact&theme=tokyonight)
+
+---
+
+## 📬 İletişim
+
+- 📧 E-posta: [hhvcv8684@gmail.com](mailto:hhvcv8684@gmail.com) *(veya h72290683@gmail.com)*
+- 🌐 Web Sitesi: [https://selfhm.ir](https://selfhm.ir)
+- 💬 Telegram: [@Ranjegham](https://t.me/Ranjegham)
+- 🐙 GitHub: [github.com/hesi22f](https://github.com/hesi22f)
+
+> *"Tek başına dik durmak, kalabalığın içinde güvenli olmaktan daha fazla özgüven gerektirir."*
+
+---
+⭐ Profilimi ziyaret ettiğiniz için teşekkürler! Beğendiyseniz yıldız verebilirsiniz.
