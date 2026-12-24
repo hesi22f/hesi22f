@@ -12,6 +12,7 @@
 - 🚀 GateKeeper üzerinde çalışıyorum: Yapay zeka ajanları için politika tabanlı ve deterministik bir çatı (framework).
 - 🐍 Küçük ve hızlı Python araçları geliştirmekten keyif alıyorum.
 - 🤖 Yapay zeka ajanları, LLM analizi ve geliştirici araçlarıyla aktif olarak ilgileniyorum.
+- 📱 Telegram botları geliştiriyorum: hesap yönetimi, otomasyon ve kullanıcı etkileşimi.
 - 🌱 Şu anda web geliştirme, hata ayıklama (debugging) ve yazılım mühendisliği üzerine kendimi geliştiriyorum.
 - 🎯 Hedefim: Türkiye'de Bilgisayar Mühendisliği eğitimi almak ve açık kaynak projelere katkıda bulunmak.
 - 📫 Bana ulaşmak için: hhvcv8684@gmail.com
@@ -38,7 +39,12 @@ Yapay zeka ajanları için politika tabanlı ve deterministik bir yaklaşım. Aj
 Python CLI aracı; Ruff, Pyflakes ve isteğe bağlı LLM desteği ile kodda gerçek hataları bulur ve projeler için net İngilizce raporlar üretir.
 
 ### 🤖 Telegram Botları & Otomasyon
-Telegram Bot API kullanarak geliştirdiğim çeşitli botlar: grup yönetimi, otomatik yanıt sistemleri ve kullanıcı etkileşim araçları.
+
+#### 📱 Selfsaz Subzero Bot
+Gelişmiş özelliklerle Telegram hesabını daha iyi yönetmek için bir uygulama.
+- Telegram Bot: [@selfsaz_subzero_bot](https://t.me/selfsaz_subzero_bot)
+- Özellikler: Hesap yönetimi, otomasyon, gelişmiş araçlar
+- Teknolojiler: Python, Telegram Bot API
 
 ### 🌐 Kişisel Web Sitesi
 Projelerimi ve kendimi tanıttığım kişisel web sitem: [selfhm.ir](https://selfhm.ir)
@@ -62,9 +68,10 @@ Projelerimi ve kendimi tanıttığım kişisel web sitem: [selfhm.ir](https://se
 
 ## 📬 İletişim
 
-- 📧 E-posta: [hhvcv8684@gmail.com](mailto:hhvcv8684@gmail.com) *(veya h72290683@gmail.com)*
+- 📧 E-posta: [hhvcv8684@gmail.com](mailto:hhvcv8684@gmail.com)
 - 🌐 Web Sitesi: [https://selfhm.ir](https://selfhm.ir)
 - 💬 Telegram: [@Ranjegham](https://t.me/Ranjegham)
+- 🤖 Bot: [@selfsaz_subzero_bot](https://t.me/selfsaz_subzero_bot)
 - 🐙 GitHub: [github.com/hesi22f](https://github.com/hesi22f)
 
 > *"Tek başına dik durmak, kalabalığın içinde güvenli olmaktan daha fazla özgüven gerektirir."*
